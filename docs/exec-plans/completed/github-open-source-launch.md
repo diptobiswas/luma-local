@@ -43,6 +43,7 @@ None.
 ## Completion notes
 
 Published 2026-08-20 at `https://github.com/diptobiswas/luma-local`. Repository
-topics, description, homepage, issues, and two-job CI were configured and
-verified. CI action majors were updated after the first successful run exposed
-Node 20 action-runtime deprecation warnings.
+topics, description, homepage, issue forms, community guidance, private
+vulnerability reporting, and two-job CI were configured and verified. CI action
+majors were updated after the first successful run exposed Node 20 action-runtime
+deprecation warnings.
